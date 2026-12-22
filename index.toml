@@ -941,28 +941,8 @@ hash = "bb4c64202f6b4fd2c4b7b320f3b32d44d9446b53c4e9596b0cc684833f54df7d"
 metafile = true
 
 [[files]]
-file = "resourcepacks/+1.21.3-fresh-moves-v3.1.1-with-animated-eyes.pw.toml"
-hash = "0cb8cd2225a070378383dcf4a0da4492d90608d5030f3e78b5a467f0572734d0"
-metafile = true
-
-[[files]]
-file = "resourcepacks/animated-items-1.21.x-26.1.x-26.2-v1.6.3.pw.toml"
-hash = "951fd1102e821e465447512785c2e461c975ab74de9e52328bf968009efb46a2"
-metafile = true
-
-[[files]]
-file = "resourcepacks/better-lanterns-v1.3.2-26.1.pw.toml"
-hash = "b0b96b7bdb66069ce8eb43c6d81a88ff7b36e7e5fe965aefc8ca0073d7651007"
-metafile = true
-
-[[files]]
-file = "resourcepacks/better-leaves-9.5.pw.toml"
-hash = "17d32247923f9d27afaeeed123ea6dc6f76dff8aba81caa4faaec33bd19e1077"
-metafile = true
-
-[[files]]
-file = "resourcepacks/dramatic-skys-demo-1.5.3.36.5.pw.toml"
-hash = "c9f4fb3278b993be78382e08c8de1494a670db533c2f59da3e1962c3a61ed579"
+file = "resourcepacks/b-lspectator-xray-7v1.2.1.pw.toml"
+hash = "19a540a7bb8107e582334a88a7970ae9c586d88cd6525989aac610f3214ccf22"
 metafile = true
 
 [[files]]
@@ -976,38 +956,8 @@ hash = "049eb57259a88b661eb4a879727a9bba7670eb078d216fee8cba42979e35703c"
 metafile = true
 
 [[files]]
-file = "resourcepacks/evenbetterenchants_v3_1.21.5+.pw.toml"
-hash = "1e23ee87b6c6f64a0c09e020638c4a9efdea8c3c7be5713713fad336322ec182"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fa+all_extensions-v1.9.2.pw.toml"
-hash = "33e9722068fc1cbb408c84fce2d8751c1520be878cf360290481242537d4256f"
-metafile = true
-
-[[files]]
 file = "resourcepacks/fancy-crops-v1.3.pw.toml"
 hash = "445ad439e8defc457f0b3e91ebebbe141ebb553fbc507824a4cfc7ca6ff1a361"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fast-better-grass.pw.toml"
-hash = "18de51bad9740bb700b74d1468126f9de6fc4128ed0b31be5a956906d4d2899b"
-metafile = true
-
-[[files]]
-file = "resourcepacks/freshanimations_v1.10.5.pw.toml"
-hash = "ea450ddaab0ba96bdbb252a3c208b8714e2b881b20de799f3f3422ffc80366ad"
-metafile = true
-
-[[files]]
-file = "resourcepacks/icons-v.1.13.4.pw.toml"
-hash = "4d691e24e3d5c97c77772abdec326152368bdc3ad423adb69554d210c0773822"
-metafile = true
-
-[[files]]
-file = "resourcepacks/low-shield.pw.toml"
-hash = "51c5f96dcd9e528bb483e0d030a0eec434409664366d34455e728a73523391f0"
 metafile = true
 
 [[files]]
@@ -1026,46 +976,11 @@ hash = "a854bd3691b2fa9442872da42be4a1e2848ad38469816a4f1b5a5f97c3f8c1b8"
 metafile = true
 
 [[files]]
-file = "resourcepacks/os-colorful-grasses-mix.pw.toml"
-hash = "ed7415d928434457a27ddd3f56645a938d900d206ce6448771867bcdd7eb5954"
-metafile = true
-
-[[files]]
-file = "resourcepacks/simple-grass-flowers-v2.0.0.pw.toml"
-hash = "183d6216e572b998381dea301e7da8e148fba3bb0f33c4fcbe11beef1b965938"
-metafile = true
-
-[[files]]
 file = "resourcepacks/theone-s-eating-animation-pack-v1.0.pw.toml"
 hash = "49f0138b6b4aa0a29a1078fe277e49a6263916bc89abe09d70718035a6a2871a"
 metafile = true
 
 [[files]]
-file = "shaderpacks/complementaryreimagined_r5.8.1.pw.toml"
-hash = "2a1efdb9ab6e49598fe690bf5638b9db968facd111a2039c694374479afab58a"
-metafile = true
-
-[[files]]
-file = "shaderpacks/hysteria-shaders-universal-v1.2.1.pw.toml"
-hash = "805571dbb89bc9af494a4ff2843107f5b12847fa62982e48455d21dddce4ee1e"
-metafile = true
-
-[[files]]
-file = "shaderpacks/insanity-shader-universal-v1.650.pw.toml"
-hash = "5d4dc9ca7f6ea4b9f306b3ec39342d6472b638e8d42cf2325d978896acd414c2"
-metafile = true
-
-[[files]]
-file = "shaderpacks/makeup-ultrafast-9.6b.pw.toml"
-hash = "c4775bf1655af14bc94829f7c68aabab2c9b2cd26f13a11bf1da56f96d6f1819"
-metafile = true
-
-[[files]]
 file = "shaderpacks/potatoshaders_v1.0d.pw.toml"
 hash = "32057ed10d2e3b4c8393239b29c7d13ac41fff061ca5f1410c752dfab1bec430"
-metafile = true
-
-[[files]]
-file = "shaderpacks/spooklementary_v2.0.4.pw.toml"
-hash = "79f28e52373935ac0da74e71a0c5f2edd930a6680b9b9303624e945aa305fbdc"
 metafile = true
