@@ -1,0 +1,12 @@
+name = "MutantsZombies-1.4.0-Forge-mc1.20.1"
+filename = "MutantsZombies-1.4.0-Forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/W0C544GP/versions/uhy2z5Mb/MutantsZombies-1.4.0-Forge-mc1.20.1.jar"
+hash-format = "sha512"
+hash = "c716c1ad1df48d546158c7d5ea906f1f62a09cc64ed4310ffa1b7372ee64d7ec4968592a4d8636f7c281db6311a0684a8b1364e6613545a01e1f826e951737ae"
+
+[update.modrinth]
+mod-id = "W0C544GP"
+version = "uhy2z5Mb"

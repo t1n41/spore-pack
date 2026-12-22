@@ -1,0 +1,12 @@
+name = "sporeunderground-bunker-spawner-compat-2"
+filename = "sporeunderground-bunker-spawner-compat-2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/f0m6woH5/versions/lmvZra4x/sporeunderground-bunker-spawner-compat-2.jar"
+hash-format = "sha512"
+hash = "edbe5dea97135a207e1b6a55fcd65007ccea68fad15afef923fb4de0adb60bb8edbb901a550ffd7745c2171ee5f1dcc20f6bf15ae82f7ea7a55aece619c53c03"
+
+[update.modrinth]
+mod-id = "f0m6woH5"
+version = "lmvZra4x"

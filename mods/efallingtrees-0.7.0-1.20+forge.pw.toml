@@ -1,0 +1,12 @@
+name = "efallingtrees-0.7.0-1.20+forge"
+filename = "efallingtrees-0.7.0-1.20+forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UJMd74i4/versions/4fZZgNGb/efallingtrees-0.7.0-1.20%2Bforge.jar"
+hash-format = "sha512"
+hash = "33831f9c6a2291e4c8b2a853edb8654d5ca3b6838ac1b12e0dd494f756ecd14f02b082274f885c203b6f02f6d14aee53b81c90867056055ad22cd1dcc5487a16"
+
+[update.modrinth]
+mod-id = "UJMd74i4"
+version = "4fZZgNGb"

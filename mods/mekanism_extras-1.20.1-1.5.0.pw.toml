@@ -1,0 +1,12 @@
+name = "mekanism_extras-1.20.1-1.5.0"
+filename = "mekanism_extras-1.20.1-1.5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HUZkxNTQ/versions/9T6CetkG/mekanism_extras-1.20.1-1.5.0.jar"
+hash-format = "sha512"
+hash = "affecd8096db9df66c39857b8bf395e7a7d72798567916f0d443dc216cad8bca72f9fbfcfcde74458757808701848f4a28f236db7057911fc318c9a69ad4a47a"
+
+[update.modrinth]
+mod-id = "HUZkxNTQ"
+version = "9T6CetkG"

@@ -1,0 +1,12 @@
+name = "Explosion-Overhaul-0.2.3.0-forge-"
+filename = "Explosion-Overhaul-0.2.3.0-forge-.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sOxnTLKl/versions/93XGK0uB/Explosion-Overhaul-0.2.3.0-forge-.jar"
+hash-format = "sha512"
+hash = "beda813f2940b9b7793a4046a439cde97caf89fce757b0e57b3f72099338dcdbec75e4b78ebf8cd3f5edacd80450297f6d44a891bd6946507ca6093c4a67e427"
+
+[update.modrinth]
+mod-id = "sOxnTLKl"
+version = "93XGK0uB"

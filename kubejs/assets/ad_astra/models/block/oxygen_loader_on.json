@@ -1,0 +1,12 @@
+{
+ "parent": "minecraft:block/cube",
+ "textures": {
+  "north": "ad_astra:block/rocketry/oxygen_loader_front_on",
+  "particle": "ad_astra:block/rocketry/oxygen_loader_front_on",
+  "up": "ad_astra:block/rocketry/body_top",
+  "down": "ad_astra:block/rocketry/body_bottom",
+  "east": "ad_astra:block/rocketry/body_left",
+  "west": "ad_astra:block/rocketry/body_right",
+  "south": "ad_astra:block/rocketry/body_back"
+ }
+}

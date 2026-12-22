@@ -1,0 +1,12 @@
+name = "ashvehicle-1.20.1-4.6-8.9"
+filename = "ashvehicle-1.20.1-4.6-8.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j7CRHkQ6/versions/6aRMLtaH/ashvehicle-1.20.1-4.6-8.9.jar"
+hash-format = "sha512"
+hash = "aec6dda8544422b7e01ec6f7049654a817e369cb2c68166767258167dfc8b194378165cb538c7f3a0aeb63849ef14e701ae4651589e1f967e046e423e6d43a9f"
+
+[update.modrinth]
+mod-id = "j7CRHkQ6"
+version = "6aRMLtaH"

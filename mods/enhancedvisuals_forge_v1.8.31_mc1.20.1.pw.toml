@@ -1,0 +1,12 @@
+name = "EnhancedVisuals_FORGE_v1.8.31_mc1.20.1"
+filename = "EnhancedVisuals_FORGE_v1.8.31_mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KjL0jE2w/versions/is6rqBhA/EnhancedVisuals_FORGE_v1.8.31_mc1.20.1.jar"
+hash-format = "sha512"
+hash = "5dce00ca989acb38a948d85ac49dc33805b252b16a901948fdc6a8324997ff9484c0db8b38d6db713413040f08b554e13a838955bd5ba3e6835ebd03c63066cf"
+
+[update.modrinth]
+mod-id = "KjL0jE2w"
+version = "is6rqBhA"

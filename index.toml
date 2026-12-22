@@ -1,0 +1,1076 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/Mekanism/additions.toml"
+hash = "4338312bb3adfdecfa567ccb08b8a303ebc2c2dfa4b203383fd3ed99afac2bb2"
+
+[[files]]
+file = "config/Mekanism/common.toml"
+hash = "8caaef542b6cafbd057d34414672735a3e6f913813dc2b3f24f3af30f362c1a0"
+
+[[files]]
+file = "config/Mekanism/gear.toml"
+hash = "04a7c6e344d9f60ee95a5ddc4dfeccf7aab98df7120eb7a29d7f7dbb69ca4d08"
+
+[[files]]
+file = "config/Mekanism/general.toml"
+hash = "ed3012efc424ba4ea7555eb9c65eee84cbb7d07d0a74f2f7fef5b3cc2c51f694"
+
+[[files]]
+file = "config/Mekanism/generator-storage.toml"
+hash = "db6aa0b38e4dadfe9fae3970599c415d96058e1a47363180d63c647ccd20d084"
+
+[[files]]
+file = "config/Mekanism/generators-gear.toml"
+hash = "b3c50755f421aff5ba6b23a9b1aa8dddf9be0d200b363635134db3ee68e11338"
+
+[[files]]
+file = "config/Mekanism/generators.toml"
+hash = "c861d7b1b9438b6950d503a80e9e16cf64b010bf2688d2c3e003410590682560"
+
+[[files]]
+file = "config/Mekanism/machine-storage.toml"
+hash = "ade378e93c7dd046ee9317c424a3675784034ef23602b9d25a57c8a048face5f"
+
+[[files]]
+file = "config/Mekanism/machine-usage.toml"
+hash = "9b8b7a7532f4f5bfaa17613677a904a48b1503db660e22084949192b1945eb86"
+
+[[files]]
+file = "config/Mekanism/tiers.toml"
+hash = "c9bac7a9ff512efaf495ce5d89299a5c6533cecae11d3c87c9bc2a28595db77e"
+
+[[files]]
+file = "config/Mekanism/tools.toml"
+hash = "6e82f7c5434e96eb928c6c9f1c3d4108dd07debc48001c4fa7a38689edcca032"
+
+[[files]]
+file = "config/Mekanism/world.toml"
+hash = "544ac46d6c31a23a028f6b871ff187fdf13aae57050c5d8b7dac3be5e10353b3"
+
+[[files]]
+file = "config/MekanismExtras/extras_machine_storage.toml"
+hash = "157c3ad49e3bbdc5c15f9c8111f96e3b55d315bb9d9c4625d4caa2010fba7e11"
+
+[[files]]
+file = "config/MekanismExtras/extras_machine_usage.toml"
+hash = "b62998c3ffd053b50261d3167672a77b23b8fc35efd3d0ba5616aa2e53f9863b"
+
+[[files]]
+file = "config/MekanismExtras/generator_extras.toml"
+hash = "dd1e9316820c9d22a6676fdbc1049a9f1988130c9ee65e1518ea6dc6c6a1ccc5"
+
+[[files]]
+file = "config/MekanismExtras/mekanism_extras.toml"
+hash = "98ed84e7b7226337aa767eb8085c5575abb458956aa30cbd6fe59f708f74aa26"
+
+[[files]]
+file = "config/MekanismExtras/world.toml"
+hash = "76c19c3e4ec68a9362ceef58475dcfab0c6ca5d1d617d7d18df756bcc2ed3976"
+
+[[files]]
+file = "config/MekanismMoreMachine/general.toml"
+hash = "02e1b102f1f4999d75141dd4fb50c575b85dad944d9aa20ada13f557276f42cc"
+
+[[files]]
+file = "config/MekanismMoreMachine/generators.toml"
+hash = "ce6ec14355956a3d4df358beb584498795761c674a42f57813eb1e8448737c68"
+
+[[files]]
+file = "config/MekanismMoreMachine/machine-storage.toml"
+hash = "ba20ba9f2bc5125af1230078b4d1fe2b887a2cc8c8a06d371ab475c2b9eebb39"
+
+[[files]]
+file = "config/MekanismMoreMachine/machine-usage.toml"
+hash = "8a9575e89e866a83ac845672a259303ed1cd0be9ed6a20c46fab38f15cf59faf"
+
+[[files]]
+file = "config/MekanismMoreMachine/tiers.toml"
+hash = "a8490ba7cb342149f4ad1529e1514fe80fd9c2456adecd4126b6a4ea4533a63a"
+
+[[files]]
+file = "config/curios-common.toml"
+hash = "5fe808869d46a4b80e1191fbe40f40a4d63987beda0eaeb2d89b909a990ea2ea"
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "459c4d9fcf137f0533da3280349f2abe51510497632130cbc23507dd121b1bd8"
+
+[[files]]
+file = "config/modernfix-common.toml"
+hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
+
+[[files]]
+file = "config/quark-common.toml"
+hash = "fedbbde3fe40c39afe3628c07d6ca35c40c8626a715d47a6048c34748b44f606"
+
+[[files]]
+file = "config/sophisticatedbackpacks-common.toml"
+hash = "6674ec92f625296aa8accc93d71fdf1eecfc8050111c5ae7b6d9a94b4fe14506"
+
+[[files]]
+file = "config/sophisticatedcore-common.toml"
+hash = "c477c3647093508f1ae4523a06d497a35f8d9f9c8fdfe83fca0403117e586453"
+
+[[files]]
+file = "config/sporeconfig.toml"
+hash = "95e067e586e21822cfe004ee82991265bc9ac4e8ac75488d89d278e424be85be"
+
+[[files]]
+file = "config/sporedata.toml"
+hash = "bce5fb1e9bfcbc8bb281271e0dcd7df603ffc00d3789a06b342ea4a5ddeca18f"
+
+[[files]]
+file = "config/superbwarfare-common.toml"
+hash = "ddd4e7a1fcf10f39e6b0cc4925bb45580f4c7463b1959a864dfc20ae9ec6d8d6"
+
+[[files]]
+file = "config/tacz-common.toml"
+hash = "1fecd7a30826575080e6a9270e7aedf6db991837922b6fbfce46a75a586c7ebf"
+
+[[files]]
+file = "config/toastcontrol-common.toml"
+hash = "0149681bc2a5638946d50bab62939512ef01939fa457336e47aa30ddaf2fe36c"
+
+[[files]]
+file = "config/watut-common.toml"
+hash = "17a113c1bf3c30dca221ee72b7285cf1cee3aea24fd5a48d82c47398e2eaa726"
+
+[[files]]
+file = "config/zeta-common.toml"
+hash = "684816927033626b990f8e277a43c0e24f6ef650cb38f9fee935f974fffd7392"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/coal_generator.json"
+hash = "bd5a8f11c262724f6cf6ac8fdb4e4628f347c02b84ffdc60e67998cad7c6ee12"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/coal_generator_on.json"
+hash = "e275eac505ea6845c6636652085dd027d667fcec80955907439b795286c6abf1"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/compressor.json"
+hash = "94c08c2fef55503048144eff456ecb0dcb2db1a52344e7082457c73424300419"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/compressor_on.json"
+hash = "76872920231c65fa6dc69b4f904ea5c7fc01b16df866a2ba690590cf74a23efc"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/cryo_freezer.json"
+hash = "8305e735d8f12b9faa548c902f2e047d04eada72ff9e7a6f6b37b1af533592b0"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/cryo_freezer_on.json"
+hash = "61b330144be95e0b3ff563396b7c6fafb6cbe2d21ea8dd6e765194f8ec9af378"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/fuel_refinery.json"
+hash = "3ec0b5332be616b951776256e59cfdbe1f79a98093b06eed16ccc629b0902f25"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/fuel_refinery_on.json"
+hash = "51eb28dfa4516d3e94cc9c4cae0a92a85953935f214909189eada139fc28a2de"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/launch_pad.json"
+hash = "b3c3ce31c1f99ff3ff848996579742f2f89283d9a7f701c48da8fd6773f7bf30"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/oxygen_loader.json"
+hash = "1f9a952feb93abe7339c8db92eb2c565dbb5fd24a4fe85e59bf8a843e6a2606e"
+
+[[files]]
+file = "kubejs/assets/ad_astra/models/block/oxygen_loader_on.json"
+hash = "4f45398c17cbe66d3196be0be20c16b8eda8f961a0f88ea48d34a3759fd64fa8"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/launch_pad.png"
+hash = "e4906f935ad0b47e0fa1934c4c0fe40914c4c41c5f4a984a814b481816b0631f"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/body_back.png"
+hash = "289532efd19b02dd67e6c339656d71e6bfb2e47aae5c6d045e471173bf7ccea2"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/body_bottom.png"
+hash = "4ad2e1312a5c9a2570398ff3fe9bbb1ff0a8775831d0a4ec4f41deba1d54c010"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/body_left.png"
+hash = "65b5ccfdee9e2565365660f62c4dfeade2fc2335bc648d0a505c4a68a7d5e7f9"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/body_right.png"
+hash = "56af10a7801ec991a75a9d0a6d6c8519d1cef8b843fc9075150924e34de6be64"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/body_top.png"
+hash = "88101e8f410c360fa1dc2a06860a83a502416da3db5d8589858e09b3ae99f95f"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/coal_generator_front.png"
+hash = "6ee20a3718fc3b868367a00515cdc09f607017795d73fcb0b8905baeace527fd"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/coal_generator_front.png.mcmeta"
+hash = "05a7b2134468f35913c38026c3e5794dd6f82a445ba09e69f0c68aa7a89a56af"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/coal_generator_front_on.png"
+hash = "a5ba7553bb203896fa731a9b9fa3cde8176e30a9fe73e1ec086128f51ea58433"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/coal_generator_front_on.png.mcmeta"
+hash = "82a072546461d9e33135974d686f4f36fa3d4feac126997969a7346ae3e6158b"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/compressor_front.png"
+hash = "ab99395c074ee0fd185df7ccebe585d1567a18d6c43b7881f810e98d5aa651fa"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/compressor_front.png.mcmeta"
+hash = "05a7b2134468f35913c38026c3e5794dd6f82a445ba09e69f0c68aa7a89a56af"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/compressor_front_on.png"
+hash = "c8d19b72fd21e2845b42ab0b6413eebac44243dbb589b7cd4841ad9cdba0e005"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/compressor_front_on.png.mcmeta"
+hash = "82a072546461d9e33135974d686f4f36fa3d4feac126997969a7346ae3e6158b"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/cryo_freezer_front.png"
+hash = "691b38a6cae20530401e0514d288f4162edeea4c72660eee4e9926bb8461a5ba"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/cryo_freezer_front.png.mcmeta"
+hash = "05a7b2134468f35913c38026c3e5794dd6f82a445ba09e69f0c68aa7a89a56af"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/cryo_freezer_front_on.png"
+hash = "ecf1c821704611a9ee13132f50049deb8a667266eb30567d4ae7a85a1068e5ff"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/cryo_freezer_front_on.png.mcmeta"
+hash = "e392e693c8a16123c5c02901fd229b97b574e6108111a1941b862e85c196097e"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/fuel_refinery_front.png"
+hash = "7abd8923a4ff54e99bba4fda7e2745636fc86c86a7305598013bfaff30bd6010"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/fuel_refinery_front.png.mcmeta"
+hash = "05a7b2134468f35913c38026c3e5794dd6f82a445ba09e69f0c68aa7a89a56af"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/fuel_refinery_front_on.png"
+hash = "292255604edab5696ca25c60f11c4fb61198a6512e7c804d28589860906b8507"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/fuel_refinery_front_on.png.mcmeta"
+hash = "0d8292b7c29c145ea98a7ad20448a15441810ecc24f37781536caa4525fe1ef3"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/lamp.png"
+hash = "aa34346570478d971b87fc0edf3843fa6451e16a798f4e95fe2555c94be32b4c"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/oxygen_loader_front.png"
+hash = "1128fb642c01ea2031c6f1218864988b0f499d4e43b28084546cca15f6fbaef9"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/oxygen_loader_front.png.mcmeta"
+hash = "05a7b2134468f35913c38026c3e5794dd6f82a445ba09e69f0c68aa7a89a56af"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/oxygen_loader_front_on.png"
+hash = "eb221cb3d63173850d2810b2715879b1cefa4e65fe762051bb6678f9240520e2"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/block/rocketry/oxygen_loader_front_on.png.mcmeta"
+hash = "0d8292b7c29c145ea98a7ad20448a15441810ecc24f37781536caa4525fe1ef3"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/coal_generator.png"
+hash = "358ce5be857a1cfbbe8ee6cad723558b2a2849a0b466d679626d409bd4b1c32f"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/compressor.png"
+hash = "fd456f214466984a22d3f9c1ec33619280dfa0ce5a478751d3cd463801abe542"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/cryo_freezer.png"
+hash = "1f9a7f5202c5d32f0603b874338261d8c34d7c2991121ea3e1101fceb8b73ef0"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/etrionic_blast_furnace.png"
+hash = "d17aad696452b16d98f018f302ef6d89941c62024876ebd7a4de11d173122ccf"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/fuel_refinery.png"
+hash = "8c2d47aedb83bb45c89a2e0e49204a46f1a45fe98e5f81af3629f265a3f9196d"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/gravity_normalizer.png"
+hash = "0cc5ef7418b619dbca046e95ce58c777f6d689d59a9c721390ee23a51a3a1aae"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/lander.png"
+hash = "dbe9c210e8d9e16789292c539789d0c6f7cfb07b0fad50c74380a99861a946e6"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/nasa_workbench.png"
+hash = "133aade6956e8a3cce4fe4719dd4691d9bbafaacf82bd5fb88725d2b14087161"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/oxygen_distributor.png"
+hash = "57840cc5517f9bca831d8853b0cefc22ae9a388f6787658b6759b7db5485f7fc"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/oxygen_loader.png"
+hash = "8c2d47aedb83bb45c89a2e0e49204a46f1a45fe98e5f81af3629f265a3f9196d"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/rocket.png"
+hash = "b5ca8830ab9d6b713f9f9248ccbf571d7c73cfbcf8be5a4ae6bb0794c7603a5f"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/rover.png"
+hash = "ea3df092aa888a178655e07e852f93e1cc7b9068503c4501b1594d3e02c767c4"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/slots/cryo.png"
+hash = "d8e5bcb7759b0097322005d7090665a1d0993d2a22d491a9c99843fceb2f14d1"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/slots/iron.png"
+hash = "d8e5bcb7759b0097322005d7090665a1d0993d2a22d491a9c99843fceb2f14d1"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/slots/steel.png"
+hash = "d8e5bcb7759b0097322005d7090665a1d0993d2a22d491a9c99843fceb2f14d1"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/solar_panel.png"
+hash = "5cc5a67d956a5568b5624a17464abc2bb74538ba98bfc2442f67b9dc5b761b53"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/container/water_pump.png"
+hash = "63db7ea13bfb37d2be02753d91f9f58f361fef3974238075e49600cd33daa531"
+
+[[files]]
+file = "kubejs/assets/ad_astra/textures/gui/sprites/options_bar.png"
+hash = "b65b2b01ef704db3effd32a817a390bff5e2e5df134a1cfbad74fe57757eee8b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/infection_turret.png"
+hash = "dc45c71b7aebdb6c12f5565c1d2041349d6e7f45d3706acfeaca735456d221e3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/infection_turret_top.png"
+hash = "580df537d28ba0c3b33f451af3c49e9016692183f246accb9c4fe56790dc15ee"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shield_generator.png"
+hash = "d93995282bca2d2b6658e29ebc34473f52b40a61e83260a14cdcc8671c9cf5ae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shield_generator_top.png"
+hash = "a7da93982853cced673f1665e3c75995272d0c90ab33dd6f0eba23b5cef2581e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/steel_reinforced_deepslate_bricks.png"
+hash = "66c0f815ea2d3e7654dc30d12ac495d859c5bed642000e9451c00e42c2caa6ce"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/calorite_clump.png"
+hash = "a78882fa26ddae9a84778d44c510e59597d817007bf54996f7184ac7c7db8226"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/calorite_dirty_dust.png"
+hash = "ad7eb6479642f2a54f21c5c747a895b4f3b2600858e923905361d40d9db63fd4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/calorite_dust.png"
+hash = "2c2f9dd9e6c2576f8343d17dcbbfbd8bb51f6b49493d77b5c7b6c6038fcbe7cf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/calorite_shard.png"
+hash = "035d3f1ef5c2dadaacc0a33c58ecced21c5649e584d88f0f45adcb32662ac7c4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/desh_clump.png"
+hash = "fb918f63f4fcb22b35e1723f6992ac3aea86614c39da59b8db13809f43749667"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/desh_dirty_dust.png"
+hash = "ed29f1f5152d90fd185388fefb591b26a91c4b3ee70716540eb10ab3cdff7523"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/desh_dust.png"
+hash = "6a0ea9698a8c95f8ac55756665af2a1eeffd27a149205b45467d14ed7cf89800"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/desh_shard.png"
+hash = "81a85f6b67365e20dfe7f1cf9bb92e65c7b516e2bf4694dc53b80f6a6e5e7242"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/nest_core.png"
+hash = "1c343eaac12890b44fc2a3696db6d178816042f9be689ac0714e9413108b6ebd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/nest_scanner.png"
+hash = "86968765878ae760313dc4cf6d855681b300ae44f8cbfed50ac55e5080848105"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ostrum_clump.png"
+hash = "e3791f08642f09acab6825582eae5084b1e4a83dc19d4358b6761a349331b1d9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ostrum_dirty_dust.png"
+hash = "67855b8a1d582ebb171b3e3b7f7ae87e1fa3acd160515c36724d9ef63b4780a0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ostrum_dust.png"
+hash = "e794616deb0f85b22991f919cda840048e41d21014d0b11abbb522ef066a6ce0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/ostrum_shard.png"
+hash = "efc429d94286a9a7d4d3050b47a902d2242bf1ba17c2d200e3256a5035406298"
+
+[[files]]
+file = "kubejs/client_scripts/unify.js"
+hash = "240db619feb9a0cc5572ad7b4d99c039859775bb4a0b39fec8455c70a1e6638c"
+
+[[files]]
+file = "kubejs/config/client.properties"
+hash = "7156359da0746bd2e16184a7efdcbd1062665bf3c035f64a9b229ebb87f9ce08"
+
+[[files]]
+file = "kubejs/config/common.properties"
+hash = "7ebcc99c5ccb4774fd53555dff0300b9655d57e3f56e417a4ec1fa3815ac7b3d"
+
+[[files]]
+file = "kubejs/server_scripts/sternik_oilrig.js"
+hash = "c7916b7dab8dc4a0fc83277cd11a049ab69176741c425b23c1f4c7c852f9fe79"
+
+[[files]]
+file = "kubejs/server_scripts/sternik_recipes.js"
+hash = "88380f96dac50cfd05446d5fbde9b2fd91ae12816adaf395781ae44558bbc9f5"
+
+[[files]]
+file = "kubejs/server_scripts/zz_conflicts.js"
+hash = "96796a30eead4e62259317377cd740b6c67039ae19fd45a929e7d2a1b8b2a758"
+
+[[files]]
+file = "kubejs/startup_scripts/sternik_blocks.js"
+hash = "febc8622dae20946213155fa2dfada08166b4aaf007703f416779bba738ee717"
+
+[[files]]
+file = "mods/ad_astra-forge-1.20.1-1.15.20.pw.toml"
+hash = "1761d3464a0e92b0d9cb81bce5b077d4bf528d1795dd36169ac0effef8646874"
+metafile = true
+
+[[files]]
+file = "mods/appleskin-forge-mc1.20.1-2.5.1.pw.toml"
+hash = "1c42306457d067186d046e9bdc3e4b2cff46417b7a0db32d535430c12055344e"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.pw.toml"
+hash = "88c72b4bc455ba3dd5b7be20fc48bcb47c5054a636ea2219dbac53d41de89cfd"
+metafile = true
+
+[[files]]
+file = "mods/ashvehicle-1.20.1-4.6-8.9.pw.toml"
+hash = "652c2ef4582a9fadc0224749e30c4ebf0a1846a0235c49fc89abfd289cf7a76e"
+metafile = true
+
+[[files]]
+file = "mods/better-snowy-biome-v2.5.1.pw.toml"
+hash = "a12b41013f4845717d5d2ad618163e457ea8b223aede9a6ec251174c796f3cbc"
+metafile = true
+
+[[files]]
+file = "mods/botarium-forge-1.20.1-2.3.4.pw.toml"
+hash = "ea97ad5ae6d2f75301f09d48f1e3f27f13b1fa7ae8a203c91eaab772ff65a5fc"
+metafile = true
+
+[[files]]
+file = "mods/burnt_basic-1.10.4.2-forge-1.20.1.pw.toml"
+hash = "b02cfb9bed20b27aee4051a4583f8712dc77777ef6d4f5495ee1b2dd8f0831f3"
+metafile = true
+
+[[files]]
+file = "mods/caelus-forge-3.2.0+1.20.1.pw.toml"
+hash = "2142d67f20bd62c4133c1c3536626bbe3afb944d78b6b8cf964ab7a81baf939e"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-11.1.136-forge.pw.toml"
+hash = "7e4185897e5e6b83db25818a6e83dbd7e1a78a2b1fe12132beb48dc41bbc636d"
+metafile = true
+
+[[files]]
+file = "mods/clumps-forge-1.20.1-12.0.0.4.pw.toml"
+hash = "21aac5d5ff07d678473abc34b27dec4938bc96aece7c51e6e3bcdd1ad1af6c09"
+metafile = true
+
+[[files]]
+file = "mods/connector-1.0.0-beta.49+1.20.1.pw.toml"
+hash = "ff8f6ad8431f4c40c342a045420b5f551f47caa2bb12e2ef0b1a5e6eab363884"
+metafile = true
+
+[[files]]
+file = "mods/continuity-3.0.0+1.20.1.forge.pw.toml"
+hash = "9de97b20806e00978beafd34ee5e93ff46c40e18c2cea160d8acd58eb246196b"
+metafile = true
+
+[[files]]
+file = "mods/corgilib-forge-1.20.1-4.0.3.6.pw.toml"
+hash = "1d40a3ea03130703e9e242d78afaabc4036120acafca3b93bf801b5abd85b9b4"
+metafile = true
+
+[[files]]
+file = "mods/coroutil-forge-1.20.1-1.3.7.pw.toml"
+hash = "9a518c8d43f7626f83c8c585191cdf6be9a61e1664eb2a2f3623bc2da48c9688"
+metafile = true
+
+[[files]]
+file = "mods/creativecore_forge_v2.12.38_mc1.20.1.pw.toml"
+hash = "da05ed8f7d06a352aaf188678751756742efe964f5a76f9d2482795733185041"
+metafile = true
+
+[[files]]
+file = "mods/curios-forge-5.14.1+1.20.1.pw.toml"
+hash = "137a267a5e312f1cdae0ff598096035a5a344448721202d09693a14bc4ae3367"
+metafile = true
+
+[[files]]
+file = "mods/data_anchor-forge-1.20.1-1.0.0.24.pw.toml"
+hash = "5d18a483239198e7b3a02ef2f65b7dbf8a021ded98fae5d4cac93a7613508baa"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns-3.0.3.f.pw.toml"
+hash = "6e03178c68c3a182446e0b970ea973992adc9ace41593643fadb581bea2a419e"
+metafile = true
+
+[[files]]
+file = "mods/easyanvils-v8.0.2-1.20.1-forge.pw.toml"
+hash = "9d9c9d8601b360fc9a5f1f34f91fa6ee3e2f73dd725feb552e19e5254b934318"
+metafile = true
+
+[[files]]
+file = "mods/efallingtrees-0.7.0-1.20+forge.pw.toml"
+hash = "0e52e90ead1dacf3d192d97f7ece14a487b6ddbcf3ec7c32f72358ad9d998617"
+metafile = true
+
+[[files]]
+file = "mods/elytraslot-forge-6.4.4+1.20.1.pw.toml"
+hash = "fff15c3360a120749531ef0f90642f0cc64f402f0adccae27bb45bc053ec2968"
+metafile = true
+
+[[files]]
+file = "mods/embeddium-0.3.31+mc1.20.1.pw.toml"
+hash = "cc3fd51b7b295b8f2f35de5870af951af0f7ed96320cda4c56aee9e31faa5316"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-core-forge-1.20.1-1.0.3.4.pw.toml"
+hash = "82ae962cd276989283b55f50b25a22a9263c4e9026d4ec10261273645532afa6"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-default-lunar-events-forge-1.20.1-1.0.0.7.pw.toml"
+hash = "91a16bd592cc0f84974d707f8c37fa510b5138fc6805642f3c5da1e1bb457abc"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-shaders-forge-1.20.1-1.0.0.5.pw.toml"
+hash = "a93977d2a0d109d5e21cbf4db2b59af16196e3a9f2e1e546a6d48f32512a76d9"
+metafile = true
+
+[[files]]
+file = "mods/enhancedvisuals_forge_v1.8.31_mc1.20.1.pw.toml"
+hash = "4778a56b635ad1be05e363f44395b090f48efbb17120c85c6e0f78c11796b3ed"
+metafile = true
+
+[[files]]
+file = "mods/explosion-overhaul-0.2.3.0-forge.pw.toml"
+hash = "1f1b50cf4fcc0495d98debc15363d77dcae539c42586d8fabe98646ff45d3016"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.92.6+1.11.14+1.20.1.pw.toml"
+hash = "0be1dcfde40e9201a39fa09d9f5d5160f1ba86fa8f6a6c562a5f7d2755d54c04"
+metafile = true
+
+[[files]]
+file = "mods/farmersdelight-1.20.1-1.3.2.pw.toml"
+hash = "0b688d360e8a23e70490cd87450bc26dd724ae89f13bd73b9d4177c6891e0a0f"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-6.0.1-forge.pw.toml"
+hash = "59cfa9b7caea7633bd38095eea395ce24d6eda00c97eb85ab302f44ec6be2ed7"
+metafile = true
+
+[[files]]
+file = "mods/flashlight-5.0-forge-1.20.1.pw.toml"
+hash = "cae1ef3a5d078bb74e42bd96fc82c9d5d4baedb6f51c5e9849edb80acca6007d"
+metafile = true
+
+[[files]]
+file = "mods/fusion-1.3.16-forge-mc1.20.1.pw.toml"
+hash = "c603463d11d6412d9dc6018c95ef52300f0f9d91ee0933f013a509930c185f6a"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-forge-1.20.1-4.8.4.pw.toml"
+hash = "6c5758de2b74f617786ae78ab6f457480c470031799c76db6fb8509f02ba0bfe"
+metafile = true
+
+[[files]]
+file = "mods/gravestone-forge-1.20.1-1.0.35-1.pw.toml"
+hash = "84fe9f35a7693d0c32fc0e6b324fdf98ac4823996f3d6d8817482798c934512d"
+metafile = true
+
+[[files]]
+file = "mods/jade-1.20.1-forge-11.13.3.pw.toml"
+hash = "b03a231f8f1df37e04fd87f088ade6df159f22be9733eaefe39833c09ea2e44d"
+metafile = true
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.49.0.188.pw.toml"
+hash = "281b741fb864c3a9b9638b537ade68911cd1c923d01b38c1512f39a0ee59892b"
+metafile = true
+
+[[files]]
+file = "mods/justenoughmekanismmultiblocks-1.20.1-4.25.pw.toml"
+hash = "d93d45c4b0aaa79f0f96d259a123561cf68695914220829595ce43da257d8bbc"
+metafile = true
+
+[[files]]
+file = "mods/keepsomeinventory-v1.3.3.pw.toml"
+hash = "4efbde8c86b0f2ee3e82bd656d279be887bba64861cf883da587ec37f6b19e53"
+metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-4.12.0-all.pw.toml"
+hash = "8589533d8ca607632f7b2c3fe7ae5c89c1fb1058c8251a03dcdfc3e3db4003f7"
+metafile = true
+
+[[files]]
+file = "mods/kubejs-forge-2001.6.5-build.26.pw.toml"
+hash = "4c6b5723ececc741a8dff4a942bf11fb54d169309f25fb30acfd3e479a4e69b4"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched-forge-1.20.1-1.4.11.pw.toml"
+hash = "d9e8a545af51ff464a16eb57feb1c0e1def6aa96322a13365f6577f2bedb0f07"
+metafile = true
+
+[[files]]
+file = "mods/littletiles_beta_v1.6.0-pre161_mc1.20.1.pw.toml"
+hash = "9d066322bdf157518c8dfefcdd3ecb3c1f312121e4bfb775e10fb190f3d3e6db"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-1.20.1-10.4.16.80.pw.toml"
+hash = "2c99fae9d07cc61c50db118648709a4ae5eb71493b0b1133c999b9df913772a1"
+metafile = true
+
+[[files]]
+file = "mods/mekanism-ad-astra-ores-forge-1.20.1-1.1.0.pw.toml"
+hash = "769a37a399bcacc82f89776e6c2f0fb5f2b43290fa8f64283a869a38e5fdfcb5"
+metafile = true
+
+[[files]]
+file = "mods/mekanism_chunkloader-1.20.1-1.1.0.jar"
+hash = "38ae783077385d9b2bff3f248bc0bfc1ff8529e4e4276646cddf74badf102157"
+
+[[files]]
+file = "mods/mekanism_extras-1.20.1-1.5.0.pw.toml"
+hash = "41abc1d8e4d6e57af95dea2eba5abd91a5813ee1c96c98e1009aafa2301c5a1f"
+metafile = true
+
+[[files]]
+file = "mods/mekanism_rocketry-1.20.1-1.0.2.jar"
+hash = "cb6bc6ec58725992c92ecbb31d9261b78912999c1218f4584ff7753e78888d96"
+
+[[files]]
+file = "mods/mekanismadditions-1.20.1-10.4.16.80.pw.toml"
+hash = "dff82f97f4fc8a5362c1d4a9a2f924d2178f85909cb70fa33fdf828866b9f36f"
+metafile = true
+
+[[files]]
+file = "mods/mekanismcovers-1.3-beta+1.20.pw.toml"
+hash = "f6afad191474982e1aa14558381cc6a6e2943edf68479833b1d21388dea7824a"
+metafile = true
+
+[[files]]
+file = "mods/mekanismgenerators-1.20.1-10.4.16.80.pw.toml"
+hash = "01ba1c370f81509b6c74fa5f74267f85356eb7a3ae08bdc20f5eb7ffb484ebaa"
+metafile = true
+
+[[files]]
+file = "mods/mekanismtools-1.20.1-10.4.16.80.pw.toml"
+hash = "282467a213c7a5e90501d10ddf108be9a8e7e7f556d8819554a5b0946d01bb9a"
+metafile = true
+
+[[files]]
+file = "mods/mekmm-1.20.1-1.2.1.pw.toml"
+hash = "ef18e20893e646d88b09fd40561a83468bc345409b1ff036e706660a5c38e263"
+metafile = true
+
+[[files]]
+file = "mods/modernfix-forge-5.27.92+mc1.20.1.pw.toml"
+hash = "30f9f0a13ca07872eaeb08265ea30de6b0527dae4819001929d03a4971c97265"
+metafile = true
+
+[[files]]
+file = "mods/mousetweaks-forge-mc1.20.1-2.25.1.pw.toml"
+hash = "197fe97fb85f77c103bb85eae807019af96e295a3700c20e3d06d06feaf1946b"
+metafile = true
+
+[[files]]
+file = "mods/mutantszombies-1.4.0-forge-mc1.20.1.pw.toml"
+hash = "7fde65b0a83c5c98a5f0571617cd9e371ca1065f5e6a7204e59a6745cb80b3de"
+metafile = true
+
+[[files]]
+file = "mods/nyfsspiders-forge-1.20.1-3.0.1.pw.toml"
+hash = "251fe585ee57733e8be16ce0315e251d48edf3cf3906c08a201b7be132d821cb"
+metafile = true
+
+[[files]]
+file = "mods/oculus-mc1.20.1-1.8.0.pw.toml"
+hash = "36d15b9c774f596c06d0676d7adf87456b18d3bca77bed92b91db1a97c47306d"
+metafile = true
+
+[[files]]
+file = "mods/placebo-1.20.1-8.6.3.pw.toml"
+hash = "3d08fd0c7bb4aab0762f5b51db602b455f42fca3db4d50a87a0c0852f84d8d4c"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v8.1.33-1.20.1-forge.pw.toml"
+hash = "2d1761a160570d20924b56bc099dbf4d492830185e0b8346118b048723b1f83c"
+metafile = true
+
+[[files]]
+file = "mods/quark-4.0-462.pw.toml"
+hash = "1d1df457f12ce904c01f488139f02851ab21f7fb7f7f7a2c5ac409875427283f"
+metafile = true
+
+[[files]]
+file = "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.pw.toml"
+hash = "0c63abbae887e6c7353d0836cc6a5b9e3fbe13b610880bf267e9943fa0b6c9ef"
+metafile = true
+
+[[files]]
+file = "mods/resourcefulconfig-forge-1.20.1-2.1.3.pw.toml"
+hash = "98a97390f0393f68658276a65258fe29770e0cf5bb8c31ed7c047f4c674bbb50"
+metafile = true
+
+[[files]]
+file = "mods/resourcefullib-forge-1.20.1-2.1.29-1.pw.toml"
+hash = "a78b62b1cde4a67199d033d14c7a82f292a0f3299713a89b0ed412856ef89a91"
+metafile = true
+
+[[files]]
+file = "mods/rhino-forge-2001.2.3-build.10.pw.toml"
+hash = "ab5656afc95107e1f10c488186717665074b23f3f4ebac811cd862bd95d643a4"
+metafile = true
+
+[[files]]
+file = "mods/ritchiesprojectilelib-2.1.1+mc.1.20.1-forge.pw.toml"
+hash = "7a749c984d73d12e575aed913b2e27a00b78d13c3bba7dc4365ac5e48a5991d0"
+metafile = true
+
+[[files]]
+file = "mods/servercore-forge-1.5.2+1.20.1.pw.toml"
+hash = "b7c51639c96d735fc319f180cababbf8508e036c5134f69ff6404522ce882a9f"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.19.2239.pw.toml"
+hash = "83480efb2d9d0d6fe980f3e7a1a527fb1ae6e2a4e29f34cd56a998b320a36818"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1.20.1-1.5.29.2459.pw.toml"
+hash = "8a3af017e8ed91be30c9e00d73e83c57800f55ea566abe31867e6656d5e786f6"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.pw.toml"
+hash = "a01d8a6451afdd374e4a92d1e55e46e2afda9f8c07cafb6a2ebf62c1c7b9b97f"
+metafile = true
+
+[[files]]
+file = "mods/spore_1.20.1_2.2.0j.pw.toml"
+hash = "7f77b0a594aa2a735c04db90973bbdd3a58a740af57f8bb72c2cca993cad6a9c"
+metafile = true
+
+[[files]]
+file = "mods/spore_menu-1.20.1-1.0.1.jar"
+hash = "cbf7f26f5c9477dfc62b7f0c203a3fb5853795670b9ad6e211af4f20dccf6652"
+
+[[files]]
+file = "mods/sporeunderground-bunker-spawner-compat-2.pw.toml"
+hash = "8ab403e4f4ca29ca8fcf58da6b907efe0faa6f9e3f570ab74be375117f3c9bcc"
+metafile = true
+
+[[files]]
+file = "mods/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.pw.toml"
+hash = "6e85db92acdb28f5ba2f85bb9d091a7b45f124ba6a0a63c9fcead6cc1994a95a"
+metafile = true
+
+[[files]]
+file = "mods/tacz-forge-1.20.1-1.2.0.pw.toml"
+hash = "73f349d45fa89211effa18d6c8917b7226890cbe1ea5841dd7177000e50e6373"
+metafile = true
+
+[[files]]
+file = "mods/tctcore-2.3-forge-1.20.1.pw.toml"
+hash = "5ef69f941bc70864c11dfec6b837b3ae4a11958e7eb38319422644d639c46aff"
+metafile = true
+
+[[files]]
+file = "mods/tectonic-3.0.17-forge-1.20.1.pw.toml"
+hash = "1ba74d1e627a729c60a1c53dafc1cdc390f94d6d1c89fc64172deba30739f55c"
+metafile = true
+
+[[files]]
+file = "mods/terrablender-forge-1.20.1-3.0.1.10.pw.toml"
+hash = "1a441f757753e9427d649ee7a5c01da25c4198871ac683997e0b92cb76dd5c80"
+metafile = true
+
+[[files]]
+file = "mods/toastcontrol-1.20.1-8.0.3.pw.toml"
+hash = "837c1cf2f16d7ca9932c9b1af9d8ff6d6264da3e1d009bb8b1025e4deb8229d1"
+metafile = true
+
+[[files]]
+file = "mods/trueuuid-1.3.0-forge-1.20.1.pw.toml"
+hash = "545d633d2d61388e0726230b73433dc2bdba1919a9e03776f51f2b7b201bc686"
+metafile = true
+
+[[files]]
+file = "mods/undergroundbunkers-1.0.5-1.20.x-forge.pw.toml"
+hash = "da1a11457e4f9567271b5ed30d4e23b1510c3e89a986bd6da9d10a70f99b5264"
+metafile = true
+
+[[files]]
+file = "mods/visualworkbench-v8.0.1-1.20.1-forge.pw.toml"
+hash = "587247e44453817825b8275b75970c571bf8acac380f14ccbbf310f78d99def6"
+metafile = true
+
+[[files]]
+file = "mods/watut-forge-1.20.1-1.2.3.pw.toml"
+hash = "23411415e4489102c13c66fa3b15222d4d05bed3bcbbba2edc34011b441ab1ed"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-forge-1.20.1-26.6.0.pw.toml"
+hash = "e2f36660ecd8ffcb35adf548d6f23fee8b99c2705e44128e71306353924efd6c"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-forge-1.20.1-1.47.0.pw.toml"
+hash = "fa36a0c26cd8bdff98032f9e186a69f64e6eecdd93d6208f551e8eb71a5c2aa3"
+metafile = true
+
+[[files]]
+file = "mods/yungsapi-1.20-forge-4.0.6.pw.toml"
+hash = "fbffc48d2c65e949a141d0924c024ea215d3c3bc1c84d430283c30263b93df7d"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterdeserttemples-1.20-forge-3.0.3.pw.toml"
+hash = "10ad23134624aa1ef9ee804f1a90d7d778cdeb7c76a306b780cce0adead23999"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterdungeons-1.20-forge-4.0.4.pw.toml"
+hash = "6fc58b02844a611c90bd69bd09222aa6f1a6a02ea99e5a0c5b252f7d514615a2"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterendisland-1.20-forge-2.0.6.pw.toml"
+hash = "dca2a438f7642f418d70a4a09546c26f2e6d0b602216bea59475424bda4d2617"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterjungletemples-1.20-forge-2.0.5.pw.toml"
+hash = "92e459e0533f789d98976c12b548b24148d3b5bea48481fcf2aeea0620fdebd8"
+metafile = true
+
+[[files]]
+file = "mods/yungsbettermineshafts-1.20-forge-4.0.4.pw.toml"
+hash = "91621bf59c60ec1654adb3551214e661621994c4d4b7c570d56851d86297583c"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetternetherfortresses-1.20-forge-2.0.6.pw.toml"
+hash = "fbc2aa34d903672472a5d50ebab8538d17786247c97803f78659d62c0de6b67c"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetteroceanmonuments-1.20-forge-3.0.4.pw.toml"
+hash = "119a4969f027083e7f0728bfffea2d2e5ea8009aeb37c397138db6b0f6fe82d5"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterstrongholds-1.20-forge-4.0.3.pw.toml"
+hash = "647c0dde3c4b1cb469847db785a83fe199d0812eba03ee9833c7962265d7d9f7"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterwitchhuts-1.20-forge-3.0.3.pw.toml"
+hash = "0f1a58fe4acd2ac4778b87192317b1930e9011c660a896559e423a6c3b56213d"
+metafile = true
+
+[[files]]
+file = "mods/zeta-1.0-31.pw.toml"
+hash = "bb4c64202f6b4fd2c4b7b320f3b32d44d9446b53c4e9596b0cc684833f54df7d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/+1.21.3-fresh-moves-v3.1.1-with-animated-eyes.pw.toml"
+hash = "0cb8cd2225a070378383dcf4a0da4492d90608d5030f3e78b5a467f0572734d0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/animated-items-1.21.x-26.1.x-26.2-v1.6.3.pw.toml"
+hash = "951fd1102e821e465447512785c2e461c975ab74de9e52328bf968009efb46a2"
+metafile = true
+
+[[files]]
+file = "resourcepacks/b-lspectator-xray-7v1.2.1.pw.toml"
+hash = "19a540a7bb8107e582334a88a7970ae9c586d88cd6525989aac610f3214ccf22"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-lanterns-v1.3.2-26.1.pw.toml"
+hash = "b0b96b7bdb66069ce8eb43c6d81a88ff7b36e7e5fe965aefc8ca0073d7651007"
+metafile = true
+
+[[files]]
+file = "resourcepacks/better-leaves-9.5.pw.toml"
+hash = "17d32247923f9d27afaeeed123ea6dc6f76dff8aba81caa4faaec33bd19e1077"
+metafile = true
+
+[[files]]
+file = "resourcepacks/dramatic-skys-demo-1.5.3.36.5.pw.toml"
+hash = "c9f4fb3278b993be78382e08c8de1494a670db533c2f59da3e1962c3a61ed579"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enchantment-outlines.pw.toml"
+hash = "3c7162b6b48cbce13d14a941ee8d6a6ec71bfad9417065004dc452a176b14655"
+metafile = true
+
+[[files]]
+file = "resourcepacks/enhanced-audio-r7.pw.toml"
+hash = "049eb57259a88b661eb4a879727a9bba7670eb078d216fee8cba42979e35703c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/evenbetterenchants_v3_1.21.5+.pw.toml"
+hash = "1e23ee87b6c6f64a0c09e020638c4a9efdea8c3c7be5713713fad336322ec182"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fa+all_extensions-v1.9.2.pw.toml"
+hash = "33e9722068fc1cbb408c84fce2d8751c1520be878cf360290481242537d4256f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops-v1.3.pw.toml"
+hash = "445ad439e8defc457f0b3e91ebebbe141ebb553fbc507824a4cfc7ca6ff1a361"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fast-better-grass.pw.toml"
+hash = "18de51bad9740bb700b74d1468126f9de6fc4128ed0b31be5a956906d4d2899b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/freshanimations_v1.10.5.pw.toml"
+hash = "ea450ddaab0ba96bdbb252a3c208b8714e2b881b20de799f3f3422ffc80366ad"
+metafile = true
+
+[[files]]
+file = "resourcepacks/icons-v.1.13.4.pw.toml"
+hash = "4d691e24e3d5c97c77772abdec326152368bdc3ad423adb69554d210c0773822"
+metafile = true
+
+[[files]]
+file = "resourcepacks/low-shield.pw.toml"
+hash = "51c5f96dcd9e528bb483e0d030a0eec434409664366d34455e728a73523391f0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/lowonfire-v26.2-8.pw.toml"
+hash = "6b5401c3cbfa0a381f62708d34fc6d3a310aee776e7e93594b0428042a411f7c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mandalasgui+dakmode_1.21.6_v2.1.pw.toml"
+hash = "7fa39be10b60f4d01868bb8893fe954a3ca28a93f8f0cebae23c524fd158cac0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/newglowingores-6-border-r.pw.toml"
+hash = "a854bd3691b2fa9442872da42be4a1e2848ad38469816a4f1b5a5f97c3f8c1b8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/os-colorful-grasses-mix.pw.toml"
+hash = "ed7415d928434457a27ddd3f56645a938d900d206ce6448771867bcdd7eb5954"
+metafile = true
+
+[[files]]
+file = "resourcepacks/simple-grass-flowers-v2.0.0.pw.toml"
+hash = "183d6216e572b998381dea301e7da8e148fba3bb0f33c4fcbe11beef1b965938"
+metafile = true
+
+[[files]]
+file = "resourcepacks/theone-s-eating-animation-pack-v1.0.pw.toml"
+hash = "49f0138b6b4aa0a29a1078fe277e49a6263916bc89abe09d70718035a6a2871a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementaryreimagined_r5.8.1.pw.toml"
+hash = "2a1efdb9ab6e49598fe690bf5638b9db968facd111a2039c694374479afab58a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/hysteria-shaders-universal-v1.2.1.pw.toml"
+hash = "805571dbb89bc9af494a4ff2843107f5b12847fa62982e48455d21dddce4ee1e"
+metafile = true
+
+[[files]]
+file = "shaderpacks/insanity-shader-universal-v1.650.pw.toml"
+hash = "5d4dc9ca7f6ea4b9f306b3ec39342d6472b638e8d42cf2325d978896acd414c2"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultrafast-9.6b.pw.toml"
+hash = "c4775bf1655af14bc94829f7c68aabab2c9b2cd26f13a11bf1da56f96d6f1819"
+metafile = true
+
+[[files]]
+file = "shaderpacks/potatoshaders_v1.0d.pw.toml"
+hash = "32057ed10d2e3b4c8393239b29c7d13ac41fff061ca5f1410c752dfab1bec430"
+metafile = true
+
+[[files]]
+file = "shaderpacks/spooklementary_v2.0.4.pw.toml"
+hash = "79f28e52373935ac0da74e71a0c5f2edd930a6680b9b9303624e945aa305fbdc"
+metafile = true
