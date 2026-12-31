@@ -369,12 +369,28 @@ file = "kubejs/assets/kubejs/textures/block/infection_turret.png"
 hash = "dc45c71b7aebdb6c12f5565c1d2041349d6e7f45d3706acfeaca735456d221e3"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/block/infection_turret_2.png"
+hash = "f84adc66fb3ffbf010f56a75f1f765a0e908941efaa3eafa95c5508a58911d71"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/infection_turret_2_top.png"
+hash = "ff715c5f0c2d7e0be60e3e70508c3ea078e43fc289e1fb45c5ce4643351f30a0"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/block/infection_turret_top.png"
 hash = "580df537d28ba0c3b33f451af3c49e9016692183f246accb9c4fe56790dc15ee"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/shield_generator.png"
 hash = "d93995282bca2d2b6658e29ebc34473f52b40a61e83260a14cdcc8671c9cf5ae"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shield_generator_2.png"
+hash = "5bbd40325075d35ebde1e0d77f17d51134c451f4be0ec9d8b4e5e1cd897747fe"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/shield_generator_2_top.png"
+hash = "8dc71d1dbdaf328c0f5bbae479e887ec38baa5ae5b28c4122a64422ccd12399a"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/shield_generator_top.png"
@@ -413,6 +429,10 @@ file = "kubejs/assets/kubejs/textures/item/desh_dust.png"
 hash = "6a0ea9698a8c95f8ac55756665af2a1eeffd27a149205b45467d14ed7cf89800"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/desh_rounds.png"
+hash = "89eb9f7694ffadb7f59cd1ec7abc35210bc756627fdb66e281aeb2d0594566b8"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/desh_shard.png"
 hash = "81a85f6b67365e20dfe7f1cf9bb92e65c7b516e2bf4694dc53b80f6a6e5e7242"
 
@@ -441,6 +461,10 @@ file = "kubejs/assets/kubejs/textures/item/ostrum_shard.png"
 hash = "efc429d94286a9a7d4d3050b47a902d2242bf1ba17c2d200e3256a5035406298"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/purifier.png"
+hash = "6b77c793400e287f208a4cf87d032fef2342ed6e2e1a4b68755261cf0d358076"
+
+[[files]]
 file = "kubejs/client_scripts/unify.js"
 hash = "240db619feb9a0cc5572ad7b4d99c039859775bb4a0b39fec8455c70a1e6638c"
 
@@ -458,7 +482,7 @@ hash = "c7916b7dab8dc4a0fc83277cd11a049ab69176741c425b23c1f4c7c852f9fe79"
 
 [[files]]
 file = "kubejs/server_scripts/sternik_recipes.js"
-hash = "88380f96dac50cfd05446d5fbde9b2fd91ae12816adaf395781ae44558bbc9f5"
+hash = "cc8a1ff10d6d0bfff29b2e535143e51b840978692bf5ccafb679c37734b3f6b9"
 
 [[files]]
 file = "kubejs/server_scripts/zz_conflicts.js"
@@ -466,7 +490,7 @@ hash = "96796a30eead4e62259317377cd740b6c67039ae19fd45a929e7d2a1b8b2a758"
 
 [[files]]
 file = "kubejs/startup_scripts/sternik_blocks.js"
-hash = "febc8622dae20946213155fa2dfada08166b4aaf007703f416779bba738ee717"
+hash = "027322b2b3f834d5b34c62dd15dcab3d95e165dfc3b2fc3d1f1f6cca025e7803"
 
 [[files]]
 file = "mods/ad_astra-forge-1.20.1-1.15.20.pw.toml"
@@ -689,8 +713,8 @@ hash = "769a37a399bcacc82f89776e6c2f0fb5f2b43290fa8f64283a869a38e5fdfcb5"
 metafile = true
 
 [[files]]
-file = "mods/mekanism_chunkloader-1.20.1-1.1.0.jar"
-hash = "38ae783077385d9b2bff3f248bc0bfc1ff8529e4e4276646cddf74badf102157"
+file = "mods/mekanism_chunkloader-1.20.1-1.2.0.jar"
+hash = "ce5de2c77266412e5b19191ec5175d296c5f6213ae446e260ab8b60c25a5badd"
 
 [[files]]
 file = "mods/mekanism_extras-1.20.1-1.5.0.pw.toml"
@@ -978,6 +1002,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/theone-s-eating-animation-pack-v1.0.pw.toml"
 hash = "49f0138b6b4aa0a29a1078fe277e49a6263916bc89abe09d70718035a6a2871a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon_v1.4.pw.toml"
+hash = "32c7cc854b0c003820ccc0e91b2fcfa43c5b318048b53e0b6a02e25a34b4735f"
 metafile = true
 
 [[files]]

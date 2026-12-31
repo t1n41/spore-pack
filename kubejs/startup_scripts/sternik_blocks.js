@@ -44,3 +44,19 @@ StartupEvents.registry('block', function (event) {
     .requiresTool(true).tagBlock('minecraft:mineable/pickaxe').tagBlock('minecraft:needs_diamond_tool').lightLevel(0.8)
     .textureAll('kubejs:block/shield_generator').texture('up', 'kubejs:block/shield_generator_top')
 })
+
+// ---- 31.12.2026: sprzet z metali z planet (sternik_kosmos.js, sternik_gameplay.js) ----
+StartupEvents.registry('item', function (event) {
+  event.create('desh_rounds').displayName('Naboje deshowe').rarity('uncommon')
+    .tooltip('Noś w ekwipunku: każde trafienie infected z broni palnej').tooltip('zużywa 1 nabój i zadaje x2.5').texture('kubejs:item/desh_rounds')
+  event.create('purifier').displayName('Oczyszczacz').maxStackSize(1).rarity('epic').glow(true)
+    .tooltip('PPM: promień (64 kratki), który wypala infected').tooltip('Nie rani graczy i nie niszczy bloków').texture('kubejs:item/purifier')
+})
+StartupEvents.registry('block', function (event) {
+  event.create('infection_turret_2').displayName('Wieżyczka antyinfekcyjna II').soundType('metal').hardness(8).resistance(1200)
+    .requiresTool(true).tagBlock('minecraft:mineable/pickaxe').tagBlock('minecraft:needs_diamond_tool')
+    .textureAll('kubejs:block/infection_turret_2').texture('up', 'kubejs:block/infection_turret_2_top')
+  event.create('shield_generator_2').displayName('Generator osłony II').soundType('metal').hardness(8).resistance(1200)
+    .requiresTool(true).tagBlock('minecraft:mineable/pickaxe').tagBlock('minecraft:needs_diamond_tool').lightLevel(0.9)
+    .textureAll('kubejs:block/shield_generator_2').texture('up', 'kubejs:block/shield_generator_2_top')
+})
