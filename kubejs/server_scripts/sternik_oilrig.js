@@ -1,9 +1,11 @@
-// ===================== OIL RIG: TYLKO NAD ZLOZEM ROPY Z AD ASTRA + STAWIANIE NA WODZIE =====================
+// ===================== OIL RIG: WYDOBYCIE TYLKO PRZY ZLOZU ROPY Z AD ASTRA + STAWIANIE NA WODZIE =====================
 // 19.12.2026
-// 1) Oil Rig (mekanism_rocketry:oil_rig) da sie postawic tylko nad zlozem ropy z Ad Astra (oil well:
-//    ropa wylewajaca sie z dna oceanu). Szuka bloku ad_astra:oil w promieniu OR_RADIUS i do OR_DEPTH w dol.
-//    Gdzie indziej postawienie jest anulowane z komunikatem, wiec platforma bez zloza nie powstanie.
-//    Nad zlozem: jezeli losowe zloze chunku (OilReservoirData) jest puste, dostaje OR_MIN..OR_MAX wiader.
+// 1) Oil Rig (mekanism_rocketry:oil_rig) da sie postawic wszedzie, ale wydobywa tylko przy zlozu ropy z Ad Astra
+//    (oil well: ropa wylewajaca sie z dna oceanu). Szuka bloku ad_astra:oil w chunku platformy + OR_RADIUS kratek
+//    dookola i do OR_DEPTH w dol. Od 31.12: bez zloza platforma zostaje, jest komunikat, a zloze chunku dostaje 0.
+//    (Nie anulowac postawienia: gra gracza pokazuje wtedy pusty slot, jakby maszyna zniknela.)
+//    Przy zlozu: jezeli losowe zloze chunku (OilReservoirData) jest puste, dostaje OR_MIN..OR_MAX wiader.
+//    Zloze jest wspolne dla chunku: gdy stoi w nim juz inna platforma, bez ropy w okolicy niczego nie zeruje.
 // 2) Prawy klik platforma w powierzchnie wody stawia ja na wodzie (jak lilie wodne).
 // Uwaga: platformy postawione przed ta zmiana nie sa sprawdzane.
 // ===========================================================================================================
@@ -29,10 +31,24 @@ function OR_call(o, names) {
   throw new Error('brak metody ' + names.join('/'))
 }
 
+// ropa w chunku platformy i OR_RADIUS kratek dookola niego (zloze jest liczone na chunk)
 function OR_findOil(level, x, y, z) {
-  for (var dy = 3; dy >= -OR_DEPTH; dy--) {
-    for (var dx = -OR_RADIUS; dx <= OR_RADIUS; dx++) for (var dz = -OR_RADIUS; dz <= OR_RADIUS; dz++) {
-      if (String(level.getBlock(x + dx, y + dy, z + dz).id) == OR_OIL) return true
+  var cx = Math.floor(x / 16) * 16, cz = Math.floor(z / 16) * 16
+  for (var by = y + 3; by >= y - OR_DEPTH; by--) {
+    for (var bx = cx - OR_RADIUS; bx <= cx + 15 + OR_RADIUS; bx++) for (var bz = cz - OR_RADIUS; bz <= cz + 15 + OR_RADIUS; bz++) {
+      if (String(level.getBlock(bx, by, bz).id) == OR_OIL) return true
+    }
+  }
+  return false
+}
+
+// czy w tym chunku stoi juz inna platforma
+function OR_otherRig(level, x, y, z) {
+  var cx = Math.floor(x / 16) * 16, cz = Math.floor(z / 16) * 16
+  for (var by = y - OR_DEPTH; by <= y + OR_DEPTH; by++) {
+    for (var bx = cx; bx < cx + 16; bx++) for (var bz = cz; bz < cz + 16; bz++) {
+      if (bx == x && by == y && bz == z) continue
+      if (String(level.getBlock(bx, by, bz).id) == OR_ID) return true
     }
   }
   return false
@@ -41,19 +57,19 @@ function OR_findOil(level, x, y, z) {
 BlockEvents.placed(OR_ID, function (event) {
   var b = event.block, level = event.level
   var x = b.x, y = b.y, z = b.z
-  var ok = false
-  try { ok = OR_findOil(level, x, y, z) } catch (err) { console.error('[sternik_oilrig] skan: ' + err); return }
-  if (!ok) {
-    if (event.player) event.player.tell(Text.red('Brak złoża ropy pod platformą. Oil Rig działa tylko nad wyciekiem ropy z dna oceanu (złoże Ad Astra).'))
-    event.cancel()
-    return
-  }
-  if (!OR_Data) return
   try {
+    var ok = OR_findOil(level, x, y, z)
     var mc = level.minecraftLevel || level
-    var data = OR_Data.get(mc)
+    var data = OR_Data ? OR_Data.get(mc) : null
     var pos = new OR_BlockPos(x, y, z)
-    if (Number(data.getRemaining(mc, pos)) <= 0) {
+    var left = data ? Number(data.getRemaining(mc, pos)) : 0
+    if (!ok) {
+      if (left > 0 && OR_otherRig(level, x, y, z)) return
+      if (data && left > 0) data.setRemaining(pos, 0)
+      if (event.player) event.player.tell(Text.red('Brak złóż ropy w okolicy.'))
+      return
+    }
+    if (data && left <= 0) {
       var buckets = OR_MIN + Math.floor(Math.random() * (OR_MAX - OR_MIN + 1))
       data.setRemaining(pos, buckets * 1000)
       if (event.player) event.player.tell(Text.green('Złoże ropy: ok. ' + buckets + ' wiader.'))

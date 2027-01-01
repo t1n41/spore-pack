@@ -465,6 +465,10 @@ file = "kubejs/assets/kubejs/textures/item/purifier.png"
 hash = "6b77c793400e287f208a4cf87d032fef2342ed6e2e1a4b68755261cf0d358076"
 
 [[files]]
+file = "kubejs/assets/mekanism_rocketry/models/item/oil_rig.json"
+hash = "a8e0f9c4e2c549b75086f15e228ba76373412769e2813f6550e964acc7cc723c"
+
+[[files]]
 file = "kubejs/client_scripts/unify.js"
 hash = "240db619feb9a0cc5572ad7b4d99c039859775bb4a0b39fec8455c70a1e6638c"
 
@@ -478,7 +482,7 @@ hash = "7ebcc99c5ccb4774fd53555dff0300b9655d57e3f56e417a4ec1fa3815ac7b3d"
 
 [[files]]
 file = "kubejs/server_scripts/sternik_oilrig.js"
-hash = "c7916b7dab8dc4a0fc83277cd11a049ab69176741c425b23c1f4c7c852f9fe79"
+hash = "9964384006cc320697c728c2c1fe4829394c64c92ba2d43b4047ced743e6645f"
 
 [[files]]
 file = "kubejs/server_scripts/sternik_recipes.js"
@@ -508,9 +512,8 @@ hash = "88c72b4bc455ba3dd5b7be20fc48bcb47c5054a636ea2219dbac53d41de89cfd"
 metafile = true
 
 [[files]]
-file = "mods/ashvehicle-1.20.1-4.6-8.9.pw.toml"
-hash = "652c2ef4582a9fadc0224749e30c4ebf0a1846a0235c49fc89abfd289cf7a76e"
-metafile = true
+file = "mods/ashvehicle-1.20.1-4.6-8.9-sbw0.8.9.2.jar"
+hash = "e7e8376cbfe3ded57241b08a1e27d20e5df983d718a4ae4af5893a5178ff273a"
 
 [[files]]
 file = "mods/better-snowy-biome-v2.5.1.pw.toml"
@@ -713,8 +716,8 @@ hash = "769a37a399bcacc82f89776e6c2f0fb5f2b43290fa8f64283a869a38e5fdfcb5"
 metafile = true
 
 [[files]]
-file = "mods/mekanism_chunkloader-1.20.1-1.2.0.jar"
-hash = "ce5de2c77266412e5b19191ec5175d296c5f6213ae446e260ab8b60c25a5badd"
+file = "mods/mekanism_chunkloader-1.20.1-1.2.1.jar"
+hash = "87d951facb1728e1d39638eb6a50d5246b3fda8310221ba4a83ae6080a23c038"
 
 [[files]]
 file = "mods/mekanism_extras-1.20.1-1.5.0.pw.toml"
@@ -722,8 +725,12 @@ hash = "41abc1d8e4d6e57af95dea2eba5abd91a5813ee1c96c98e1009aafa2301c5a1f"
 metafile = true
 
 [[files]]
-file = "mods/mekanism_rocketry-1.20.1-1.0.2.jar"
-hash = "cb6bc6ec58725992c92ecbb31d9261b78912999c1218f4584ff7753e78888d96"
+file = "mods/mekanism_rocketry-1.20.1-1.1.2.jar"
+hash = "7756d32516887c946b7329f032d2843b7bacd6e135d616af5b16b86b1166d737"
+
+[[files]]
+file = "mods/mekanism_station-1.20.1-1.0.1.jar"
+hash = "4c1d71701aec67acc43288530449f9c301e075528fe29ad5a9d6e7485b093839"
 
 [[files]]
 file = "mods/mekanismadditions-1.20.1-10.4.16.80.pw.toml"
