@@ -716,8 +716,8 @@ hash = "769a37a399bcacc82f89776e6c2f0fb5f2b43290fa8f64283a869a38e5fdfcb5"
 metafile = true
 
 [[files]]
-file = "mods/mekanism_chunkloader-1.20.1-1.3.1.jar"
-hash = "c0e0d1a39bcb85179f89ef5fea030643ba4b1461bd78d887cdf3d39c308e6e4f"
+file = "mods/mekanism_chunkloader-1.20.1-1.3.4.jar"
+hash = "c85310ac38f7394bd74438382616f1a34e2062d1a5cc903adf41353f0704b1ab"
 
 [[files]]
 file = "mods/mekanism_extras-1.20.1-1.5.0.pw.toml"
@@ -725,8 +725,8 @@ hash = "41abc1d8e4d6e57af95dea2eba5abd91a5813ee1c96c98e1009aafa2301c5a1f"
 metafile = true
 
 [[files]]
-file = "mods/mekanism_rocketry-1.20.1-1.1.3.jar"
-hash = "4a17112f44163924246796221539db88e495b60ca7b14830c3f8692f9c2b5026"
+file = "mods/mekanism_rocketry-1.20.1-1.1.5.jar"
+hash = "ce648e6b39e6630e500d8685903227a8ca9292433c3a8313e7484d11e78fee0d"
 
 [[files]]
 file = "mods/mekanism_station-1.20.1-1.0.1.jar"
